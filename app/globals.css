@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Cinzel", "Georgia", serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-ember hover:bg-[#d9703f] text-void font-semibold rounded-xl2 px-4 py-3 min-h-[46px] transition-colors duration-150 active:scale-[0.98];
+  }
+  .btn-secondary {
+    @apply bg-panel2 hover:bg-panel border border-line text-parchment rounded-md px-3 py-2 min-h-[42px] text-sm transition-colors duration-150 active:scale-[0.98];
+  }
+}
+
+html.light body {
+  background: #f4f1ea;
+  color: #1b1a17;
+}
+html.light .bg-panel,
+html.light .bg-panel2 {
+  background: #ffffff;
+}
+html.light .border-line {
+  border-color: #ddd6c6;
+}
+html.light .text-parchment {
+  color: #1b1a17;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2c33;
+  border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
